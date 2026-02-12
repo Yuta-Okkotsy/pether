@@ -1,0 +1,107 @@
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: white;
+    padding: 20px;
+}
+nav{
+    display: flex;
+    gap: 30px;
+}
+a{
+    text-decoration: none;
+}
+.yea{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    background-color: white;
+    gap: 10px;
+}
+.yea img{
+    margin-right: 800px;
+}
+.btn1{
+    background-color: black;
+    color: white;
+    border:none;
+    border-radius: 10px;
+    padding: 10px 5px;
+}
+.logo{
+    background-color: gray;
+
+}
+.logo h1,p{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.asa{
+    margin-left: 755px;
+}
+.header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.ok{
+    background-image:url(assest/IMAGE\ \(8\).svg) ;
+    width: 100%;
+    height: 600px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    background-repeat: no-repeat;
+}
+.x{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+}
+.our h1{
+    display: flex;
+    justify-content: center;
+}
+.imge{
+    background-image: url(assest/IMAGE\ \(12\).svg);
+    width: 100%;
+    height: 600px;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+.ims{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+    gap: 100px;
+    width: 100;
+    height: 200px;
+}
+.egg{
+    background-image: url(assest/IMAGE\ \(17\).svg);
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 600px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.grey{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: gray;
+    width: 100%;
+    height:200px;
+}
+.ol{
+    display: flex;
+    justify-content: flex-end;
+}
